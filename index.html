@@ -45,6 +45,7 @@ h1{margin:0;font-size:24px;line-height:1.3}
 }
 .get:active{filter:brightness(.88)}
 .get:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.get.alt{margin-top:0;background:var(--surface);color:var(--fg);border:1px solid var(--line);font-size:16px;padding:14px 20px}
 .get small{display:block;font-weight:500;font-size:13px;opacity:.75}
 .req{margin:0;color:var(--muted);font-size:13px;text-align:center}
 
@@ -92,7 +93,11 @@ footer{margin-top:40px;color:var(--faint);font-size:13px;text-align:center}
 
   <a class="get" href="https://github.com/eunjin090916-max/vibe-timer-app/releases/latest/download/vibe-timer.apk">
     안드로이드 앱 받기
-    <small>버전 1.3 · APK · 0.7MB</small>
+    <small>잠금 포함 · 버전 1.4.1 · APK · 0.8MB</small>
+  </a>
+  <a class="get alt" href="https://github.com/eunjin090916-max/vibe-timer-app/releases/latest/download/timer-only.apk">
+    타이머만 받기
+    <small>잠금 없이 타이머만 · 버전 1.4 · APK · 0.8MB</small>
   </a>
   <p class="req">안드로이드 8.0 이상 · 아이폰은 지원하지 않아요</p>
 
@@ -116,6 +121,7 @@ footer{margin-top:40px;color:var(--faint);font-size:13px;text-align:center}
       <li><div>배터리 사용 제한 없음도 켜 두세요.
         <span class="hint">휴대폰이 앱을 백그라운드에서 임의로 끄지 않아 잠금이 끝까지 유지돼요.</span></div></li>
     </ol>
+    <p class="after">타이머만 받은 경우에는 1번만 하면 돼요. 권한 설정이 필요 없어요.</p>
   </section>
 
   <section>
@@ -128,14 +134,14 @@ footer{margin-top:40px;color:var(--faint);font-size:13px;text-align:center}
   <section>
     <h2>파일 확인</h2>
     <dl class="card">
-      <dt>버전</dt><dd>1.3</dd>
-      <dt>APK SHA-256</dt><dd>314d650d71c5a233ca41312418405b3ccfed0ca26c149724f30c8581911e1bf0</dd>
-      <dt>서명 인증서 SHA-256</dt><dd>87:F9:36:D7:47:E6:0C:78:62:91:50:3D:3B:FF:7F:51:8F:15:41:A6:3C:11:3D:10:62:34:95:7E:BC:0C:BF:91</dd>
+      <dt>잠금 포함 · 1.4.1 · vibe-timer.apk</dt><dd>5a1252ab04cb889ddd092f0de620dca07de54a54be9bac00cc91f8f6eb5b774f</dd>
+      <dt>타이머만 · 1.4 · timer-only.apk</dt><dd>09a7868f307b79d7d1da5142d70eb5bfae4cce5785dc8489c1b2ba6bb3743045</dd>
+      <dt>서명 인증서 SHA-256 (두 앱 같음)</dt><dd>87:F9:36:D7:47:E6:0C:78:62:91:50:3D:3B:FF:7F:51:8F:15:41:A6:3C:11:3D:10:62:34:95:7E:BC:0C:BF:91</dd>
     </dl>
     <p class="after">새 버전이 나오면 같은 버튼으로 받아 덮어 설치하면 돼요. 설정과 허용한 앱은 그대로 남아요.</p>
   </section>
 
-  <footer>잠금 없이 타이머만 쓰려면 <a href="https://eunjin090916-max.github.io/Vibe-timer/">웹 버전</a>을 이용해 주세요.</footer>
+  <footer>설치 없이 쓰려면 <a href="https://eunjin090916-max.github.io/Vibe-timer/">웹 버전</a>을 이용해 주세요.</footer>
 </main>
 </body>
 </html>
