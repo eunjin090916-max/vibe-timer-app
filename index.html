@@ -79,6 +79,23 @@ dd{margin:0;font-family:var(--mono);word-break:break-all}
 .after{margin:10px 0 0;color:var(--muted);font-size:14px}
 
 footer{margin-top:40px;color:var(--faint);font-size:13px;text-align:center}
+
+dialog.guide{
+  width:min(92vw,460px);padding:22px 20px 18px;border-radius:18px;
+  background:var(--surface);color:var(--fg);border:1px solid var(--line);
+}
+dialog.guide::backdrop{background:rgba(0,0,0,.72)}
+.guide h3{margin:0 0 6px;font-size:19px;line-height:1.35}
+.guide p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.guide ol{margin:0 0 18px;padding:0;list-style:none;counter-reset:g;display:grid;gap:10px}
+.guide li{counter-increment:g;display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;font-size:15px}
+.guide li::before{
+  content:counter(g);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:var(--surface-hi);border:1px solid var(--line);color:var(--lit);font-weight:700;font-size:13px;
+}
+.guide li b{color:var(--lit);font-weight:700}
+.guide .go{margin:0 0 8px}
+.guide .close{display:block;width:100%;padding:12px;border:0;background:none;color:var(--muted);font:inherit;font-size:15px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -93,11 +110,11 @@ footer{margin-top:40px;color:var(--faint);font-size:13px;text-align:center}
 
   <a class="get" href="https://github.com/eunjin090916-max/vibe-timer-app/releases/latest/download/vibe-timer.apk">
     안드로이드 앱 받기
-    <small>잠금 포함 · 버전 1.4.2 · APK · 0.8MB</small>
+    <small>잠금 포함 · 버전 1.4.3 · APK · 0.8MB</small>
   </a>
   <a class="get alt" href="https://github.com/eunjin090916-max/vibe-timer-app/releases/latest/download/timer-only.apk">
     타이머만 받기
-    <small>잠금 없이 타이머만 · 버전 1.4.2 · APK · 0.8MB</small>
+    <small>잠금 없이 타이머만 · 버전 1.4.3 · APK · 0.8MB</small>
   </a>
   <p class="req">안드로이드 8.0 이상 · 아이폰은 지원하지 않아요</p>
 
@@ -115,7 +132,7 @@ footer{margin-top:40px;color:var(--faint);font-size:13px;text-align:center}
     <h2>설치 방법</h2>
     <ol class="card steps">
       <li><div>위 버튼으로 받은 <span class="path">vibe-timer.apk</span>를 열고 설치를 눌러 주세요.
-        <span class="hint">“출처를 알 수 없는 앱” 안내가 뜨면 설정에서 지금 쓰는 브라우저의 앱 설치를 허용한 뒤 돌아와 주세요. Play 프로텍트 경고가 뜨면 경고 안의 세부정보를 펼쳐 설치를 계속할 수 있어요.</span></div></li>
+        <span class="hint">“출처를 알 수 없는 앱” 안내가 뜨면 설정에서 지금 쓰는 브라우저의 앱 설치를 허용한 뒤 돌아와 주세요. 설치가 막히면 <span class="path">Play 스토어 → 오른쪽 위 프로필 → Play 프로텍트 → 오른쪽 위 ⚙ → Play 프로텍트로 앱 검사</span>를 끄고 다시 설치해 주세요.</span></div></li>
       <li><div>앱을 열고 <span class="path">처음 한 번 설정</span>에서 접근성 권한을 켜 주세요.
         <span class="hint">회색으로 막혀서 켜지지 않으면 <span class="path">설정 → 애플리케이션 → 독서실 암기 타이머 → 오른쪽 위 ⋮ → 제한된 설정 허용</span>을 누른 뒤 다시 켜 주세요. 웹에서 받은 앱이라 안드로이드가 처음에는 막아 둬요.</span></div></li>
       <li><div>배터리 사용 제한 없음도 켜 두세요.
@@ -134,8 +151,8 @@ footer{margin-top:40px;color:var(--faint);font-size:13px;text-align:center}
   <section>
     <h2>파일 확인</h2>
     <dl class="card">
-      <dt>잠금 포함 · 1.4.2 · vibe-timer.apk</dt><dd>46832a235d8e442a84f37a9d24250b58d4081e98227f0b36e74ac83adbe3a26d</dd>
-      <dt>타이머만 · 1.4.2 · timer-only.apk</dt><dd>ccae64092ae6525d7fb4223d4f0211742a3c34ece1408db39c164010abeada00</dd>
+      <dt>잠금 포함 · 1.4.3 · vibe-timer.apk</dt><dd>ae033f22e07c0eb0728c6c73f9f8a20d16fca50187700dd951efa0547a8e6047</dd>
+      <dt>타이머만 · 1.4.3 · timer-only.apk</dt><dd>cb2439329a546bc917e4b2c6a2ae7c36ac73e7f00a463919f4236e0e1aa82c32</dd>
       <dt>서명 인증서 SHA-256 (두 앱 같음)</dt><dd>87:F9:36:D7:47:E6:0C:78:62:91:50:3D:3B:FF:7F:51:8F:15:41:A6:3C:11:3D:10:62:34:95:7E:BC:0C:BF:91</dd>
     </dl>
     <p class="after">새 버전이 나오면 같은 버튼으로 받아 덮어 설치하면 돼요. 설정과 허용한 앱은 그대로 남아요.</p>
@@ -143,5 +160,35 @@ footer{margin-top:40px;color:var(--faint);font-size:13px;text-align:center}
 
   <footer>설치 없이 쓰려면 <a href="https://eunjin090916-max.github.io/Vibe-timer/">웹 버전</a>을 이용해 주세요.</footer>
 </main>
+
+<dialog class="guide" id="guide" aria-labelledby="guide-title">
+  <h3 id="guide-title">설치 전에 Play 프로텍트를 꺼 주세요</h3>
+  <p>Play 스토어 밖에서 받은 앱이라, 이 과정을 안 하면 설치가 막혀요.</p>
+  <ol>
+    <li><span><b>Play 스토어</b> 앱을 열어요</span></li>
+    <li><span>오른쪽 위 <b>프로필</b>을 눌러요</span></li>
+    <li><span><b>Play 프로텍트</b>를 눌러요</span></li>
+    <li><span>오른쪽 위 <b>⚙</b>를 눌러요</span></li>
+    <li><span><b>Play 프로텍트로 앱 검사</b>를 꺼요</span></li>
+  </ol>
+  <p>설치가 끝나면 다시 켜 두세요. 잠금 포함 버전은 앱 안의 처음 설정에서도 다시 켜도록 안내해 드려요.</p>
+  <a class="get go" id="guide-go" href="#">완료</a>
+  <button class="close" type="button" id="guide-close">닫기</button>
+</dialog>
+<script>
+(() => {
+  const d = document.getElementById('guide');
+  if (!d || typeof d.showModal !== 'function') return; // old browser: the link just downloads
+  const go = document.getElementById('guide-go');
+  document.querySelectorAll('main a.get').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    go.href = a.href;
+    d.showModal();
+  }));
+  go.addEventListener('click', () => d.close());
+  document.getElementById('guide-close').addEventListener('click', () => d.close());
+  d.addEventListener('click', e => { if (e.target === d) d.close(); });
+})();
+</script>
 </body>
 </html>
